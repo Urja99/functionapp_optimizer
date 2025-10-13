@@ -1,0 +1,1000 @@
+{
+    "Config": [
+        {
+            "Parameter": "Quantity Demand Drop%",
+            "Value": "Yes"
+        },
+        {
+            "Parameter": "Activate CG Price Ladder",
+            "Value": "Yes"
+        },
+        {
+            "Parameter": "Activate MATERIAL Price Ladder",
+            "Value": "No"
+        }
+    ],
+    "SKU Activation": [
+        {
+            "MATERIAL_GROUP": "AKYNZEO",
+            "RUN_OPTIMISER": "Yes"
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "RUN_OPTIMISER": "Yes"
+        },
+        {
+            "MATERIAL_GROUP": "MYONAL",
+            "RUN_OPTIMISER": "Yes"
+        },
+        {
+            "MATERIAL_GROUP": "URGOTUL",
+            "RUN_OPTIMISER": "Yes"
+        },
+        {
+            "MATERIAL_GROUP": "URGOCLEAN",
+            "RUN_OPTIMISER": "Yes"
+        }
+    ],
+    "Demand Constraint": [
+        {
+            "MATERIAL_GROUP": "AKYNZEO",
+            "MATERIAL": "AKYNZEO 300MG/0.5MG ORAL CAPSULES",
+            "Demand Drop": 5
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 6 MG TAB",
+            "Demand Drop": 5
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 12 MG TAB",
+            "Demand Drop": 5
+        },
+        {
+            "MATERIAL_GROUP": "MYONAL",
+            "MATERIAL": "MYONAL 50 MG TAB",
+            "Demand Drop": 5
+        },
+        {
+            "MATERIAL_GROUP": "URGOTUL",
+            "MATERIAL": "URGOTUL ABSORB 15X20",
+            "Demand Drop": 5
+        },
+        {
+            "MATERIAL_GROUP": "URGOCLEAN",
+            "MATERIAL": "URGOCLEAN AG 10X10",
+            "Demand Drop": 5
+        }
+    ],
+    "Bounds": [
+        {
+            "MATERIAL_GROUP": "AKYNZEO",
+            "MATERIAL": "AKYNZEO 300MG/0.5MG ORAL CAPSULES",
+            "CUSTOMER_GROUP": "CHAIN PHARMACY",
+            "Average Price": 1256301.91960625,
+            "Current Lower Bound": 871494.6259,
+            "Current Upper Bound": 1449873.418,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.04,
+            "%Upper Bound": 0.04,
+            "Effective Lower Bound": 1206049.842822,
+            "Effective Upper Bound": 1306553.9963905
+        },
+        {
+            "MATERIAL_GROUP": "AKYNZEO",
+            "MATERIAL": "AKYNZEO 300MG/0.5MG ORAL CAPSULES",
+            "CUSTOMER_GROUP": "GENERAL CLINIC",
+            "Average Price": 1339117.429905994,
+            "Current Lower Bound": 871494.6259,
+            "Current Upper Bound": 1449873.418,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.04,
+            "%Upper Bound": 0.04,
+            "Effective Lower Bound": 1285552.7327097543,
+            "Effective Upper Bound": 1392682.127102234
+        },
+        {
+            "MATERIAL_GROUP": "AKYNZEO",
+            "MATERIAL": "AKYNZEO 300MG/0.5MG ORAL CAPSULES",
+            "CUSTOMER_GROUP": "GOVERNMENT HOSPITAL",
+            "Average Price": 1302095.459755583,
+            "Current Lower Bound": 871494.6259227848,
+            "Current Upper Bound": 1449873.417736842,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.07,
+            "%Upper Bound": 0.04,
+            "Effective Lower Bound": 1210948.7775726921,
+            "Effective Upper Bound": 1354179.2781458064
+        },
+        {
+            "MATERIAL_GROUP": "AKYNZEO",
+            "MATERIAL": "AKYNZEO 300MG/0.5MG ORAL CAPSULES",
+            "CUSTOMER_GROUP": "PHARMACY STORE",
+            "Average Price": 1317776.284053134,
+            "Current Lower Bound": 871494.6259346153,
+            "Current Upper Bound": 1449873.417933333,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.03,
+            "%Upper Bound": 0.03,
+            "Effective Lower Bound": 1278242.99553154,
+            "Effective Upper Bound": 1357309.5725747282
+        },
+        {
+            "MATERIAL_GROUP": "AKYNZEO",
+            "MATERIAL": "AKYNZEO 300MG/0.5MG ORAL CAPSULES",
+            "CUSTOMER_GROUP": "PRIVATE HOSPITAL",
+            "Average Price": 1319002.610634338,
+            "Current Lower Bound": 871494.6259257144,
+            "Current Upper Bound": 1449873.417793814,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.03,
+            "%Upper Bound": 0.03,
+            "Effective Lower Bound": 1279432.532315308,
+            "Effective Upper Bound": 1358572.6889533682
+        },
+        {
+            "MATERIAL_GROUP": "AKYNZEO",
+            "MATERIAL": "AKYNZEO 300MG/0.5MG ORAL CAPSULES",
+            "CUSTOMER_GROUP": "WHOLESALER - PHARMACY",
+            "Average Price": 1247650.409001705,
+            "Current Lower Bound": 871494.6259,
+            "Current Upper Bound": 1449000,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.04,
+            "%Upper Bound": 0.04,
+            "Effective Lower Bound": 1197744.3926416368,
+            "Effective Upper Bound": 1297556.4253617732
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 12 MG TAB",
+            "CUSTOMER_GROUP": "CHAIN PHARMACY",
+            "Average Price": 670606.6554938831,
+            "Current Lower Bound": 465051.4755927273,
+            "Current Upper Bound": 712154,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.03,
+            "%Upper Bound": 0.03,
+            "Effective Lower Bound": 650488.4558290666,
+            "Effective Upper Bound": 690724.8551586996
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 12 MG TAB",
+            "CUSTOMER_GROUP": "GENERAL CLINIC",
+            "Average Price": 673859.6651913333,
+            "Current Lower Bound": 465051.4756,
+            "Current Upper Bound": 712154,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.08,
+            "%Upper Bound": 0.08,
+            "Effective Lower Bound": 619950.8919760266,
+            "Effective Upper Bound": 727768.43840664
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 12 MG TAB",
+            "CUSTOMER_GROUP": "GOVERNMENT HOSPITAL",
+            "Average Price": 663453.2367869281,
+            "Current Lower Bound": 465051.4756,
+            "Current Upper Bound": 712154,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.07,
+            "%Upper Bound": 0.07,
+            "Effective Lower Bound": 617011.5102118432,
+            "Effective Upper Bound": 709894.9633620131
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 12 MG TAB",
+            "CUSTOMER_GROUP": "PHARMACY STORE",
+            "Average Price": 672082.7850644107,
+            "Current Lower Bound": 465051.4755634146,
+            "Current Upper Bound": 712154,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.03,
+            "%Upper Bound": 0.03,
+            "Effective Lower Bound": 651920.3015124783,
+            "Effective Upper Bound": 692245.268616343
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 12 MG TAB",
+            "CUSTOMER_GROUP": "PRIVATE HOSPITAL",
+            "Average Price": 672033.6402877322,
+            "Current Lower Bound": 465051.4756,
+            "Current Upper Bound": 712154,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.03,
+            "%Upper Bound": 0.03,
+            "Effective Lower Bound": 651872.6310791003,
+            "Effective Upper Bound": 692194.6494963642
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 12 MG TAB",
+            "CUSTOMER_GROUP": "WHOLESALER - PHARMACY",
+            "Average Price": 667828.717091134,
+            "Current Lower Bound": 465051.4755714285,
+            "Current Upper Bound": 712154,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.08,
+            "%Upper Bound": 0.07,
+            "Effective Lower Bound": 614402.4197238433,
+            "Effective Upper Bound": 714576.7272875134
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 6 MG TAB",
+            "CUSTOMER_GROUP": "CHAIN PHARMACY",
+            "Average Price": 499668.1801589577,
+            "Current Lower Bound": 342662.0162,
+            "Current Upper Bound": 531693,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.03,
+            "%Upper Bound": 0.03,
+            "Effective Lower Bound": 484678.134754189,
+            "Effective Upper Bound": 514658.2255637264
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 6 MG TAB",
+            "CUSTOMER_GROUP": "GENERAL CLINIC",
+            "Average Price": 498056.3664209201,
+            "Current Lower Bound": 342662.0162,
+            "Current Upper Bound": 531693,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.03,
+            "%Upper Bound": 0.03,
+            "Effective Lower Bound": 483114.6754282925,
+            "Effective Upper Bound": 512998.0574135478
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 6 MG TAB",
+            "CUSTOMER_GROUP": "GOVERNMENT HOSPITAL",
+            "Average Price": 479052.1147111111,
+            "Current Lower Bound": 342662.0162,
+            "Current Upper Bound": 531693,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.05,
+            "%Upper Bound": 0.05,
+            "Effective Lower Bound": 455099.5089755555,
+            "Effective Upper Bound": 503004.7204466667
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 6 MG TAB",
+            "CUSTOMER_GROUP": "PHARMACY STORE",
+            "Average Price": 501215.1066580447,
+            "Current Lower Bound": 342662.0162,
+            "Current Upper Bound": 531693,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.08,
+            "%Upper Bound": 0.08,
+            "Effective Lower Bound": 461117.8981254011,
+            "Effective Upper Bound": 541312.3151906882
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 6 MG TAB",
+            "CUSTOMER_GROUP": "PRIVATE HOSPITAL",
+            "Average Price": 500743.3639717867,
+            "Current Lower Bound": 342662.0162,
+            "Current Upper Bound": 531693,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.08,
+            "%Upper Bound": 0.08,
+            "Effective Lower Bound": 460683.8948540438,
+            "Effective Upper Bound": 540802.8330895297
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 6 MG TAB",
+            "CUSTOMER_GROUP": "WHOLESALER - PHARMACY",
+            "Average Price": 497903.0807077857,
+            "Current Lower Bound": 342662.0161491229,
+            "Current Upper Bound": 531693,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.03,
+            "%Upper Bound": 0.03,
+            "Effective Lower Bound": 482965.9882865521,
+            "Effective Upper Bound": 512840.1731290193
+        },
+        {
+            "MATERIAL_GROUP": "MYONAL",
+            "MATERIAL": "MYONAL 50 MG TAB",
+            "CUSTOMER_GROUP": "CHAIN PHARMACY",
+            "Average Price": 721117.4828161313,
+            "Current Lower Bound": 506025.9963246809,
+            "Current Upper Bound": 764232,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.03,
+            "%Upper Bound": 0.03,
+            "Effective Lower Bound": 699483.9583316473,
+            "Effective Upper Bound": 742751.0073006153
+        },
+        {
+            "MATERIAL_GROUP": "MYONAL",
+            "MATERIAL": "MYONAL 50 MG TAB",
+            "CUSTOMER_GROUP": "GENERAL CLINIC",
+            "Average Price": 722247.8955473604,
+            "Current Lower Bound": 506025.9963,
+            "Current Upper Bound": 764232,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.03,
+            "%Upper Bound": 0.03,
+            "Effective Lower Bound": 700580.4586809396,
+            "Effective Upper Bound": 743915.3324137812
+        },
+        {
+            "MATERIAL_GROUP": "MYONAL",
+            "MATERIAL": "MYONAL 50 MG TAB",
+            "CUSTOMER_GROUP": "GOVERNMENT HOSPITAL",
+            "Average Price": 719261.3776014012,
+            "Current Lower Bound": 506025.9963277778,
+            "Current Upper Bound": 764232,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.08,
+            "%Upper Bound": 0.08,
+            "Effective Lower Bound": 661720.4673932891,
+            "Effective Upper Bound": 776802.2878095133
+        },
+        {
+            "MATERIAL_GROUP": "MYONAL",
+            "MATERIAL": "MYONAL 50 MG TAB",
+            "CUSTOMER_GROUP": "PHARMACY STORE",
+            "Average Price": 722195.1189626546,
+            "Current Lower Bound": 506025.9962767327,
+            "Current Upper Bound": 764232,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.09,
+            "%Upper Bound": 0.09,
+            "Effective Lower Bound": 657197.5582560158,
+            "Effective Upper Bound": 787192.6796692936
+        },
+        {
+            "MATERIAL_GROUP": "MYONAL",
+            "MATERIAL": "MYONAL 50 MG TAB",
+            "CUSTOMER_GROUP": "PRIVATE HOSPITAL",
+            "Average Price": 721249.6309663305,
+            "Current Lower Bound": 506025.9963032345,
+            "Current Upper Bound": 764232,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.03,
+            "%Upper Bound": 0.03,
+            "Effective Lower Bound": 699612.1420373406,
+            "Effective Upper Bound": 742887.1198953205
+        },
+        {
+            "MATERIAL_GROUP": "MYONAL",
+            "MATERIAL": "MYONAL 50 MG TAB",
+            "CUSTOMER_GROUP": "WHOLESALER - PHARMACY",
+            "Average Price": 719213.004158723,
+            "Current Lower Bound": 506025.9962546296,
+            "Current Upper Bound": 764232,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.08,
+            "%Upper Bound": 0.08,
+            "Effective Lower Bound": 661675.9638260253,
+            "Effective Upper Bound": 776750.044491421
+        },
+        {
+            "MATERIAL_GROUP": "URGOCLEAN",
+            "MATERIAL": "URGOCLEAN AG 10X10",
+            "CUSTOMER_GROUP": "GOVERNMENT HOSPITAL",
+            "Average Price": 1185332.344769048,
+            "Current Lower Bound": 776368.2755,
+            "Current Upper Bound": 1296868,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.05,
+            "%Upper Bound": 0.05,
+            "Effective Lower Bound": 1126065.7275305956,
+            "Effective Upper Bound": 1244598.9620075005
+        },
+        {
+            "MATERIAL_GROUP": "URGOCLEAN",
+            "MATERIAL": "URGOCLEAN AG 10X10",
+            "CUSTOMER_GROUP": "PHARMACY STORE",
+            "Average Price": 1259764.572445714,
+            "Current Lower Bound": 776368.2756,
+            "Current Upper Bound": 1296868,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.03,
+            "%Upper Bound": 0.03,
+            "Effective Lower Bound": 1221971.6352723425,
+            "Effective Upper Bound": 1297557.5096190854
+        },
+        {
+            "MATERIAL_GROUP": "URGOTUL",
+            "MATERIAL": "URGOTUL ABSORB 15X20",
+            "CUSTOMER_GROUP": "GOVERNMENT HOSPITAL",
+            "Average Price": 2032755.108552083,
+            "Current Lower Bound": 1217828.769125,
+            "Current Upper Bound": 2730214.588333333,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.05,
+            "%Upper Bound": 0.05,
+            "Effective Lower Bound": 1931117.3531244786,
+            "Effective Upper Bound": 2134392.863979687
+        },
+        {
+            "MATERIAL_GROUP": "URGOTUL",
+            "MATERIAL": "URGOTUL ABSORB 15X20",
+            "CUSTOMER_GROUP": "PHARMACY STORE",
+            "Average Price": 1887923.751117647,
+            "Current Lower Bound": 1217828.769,
+            "Current Upper Bound": 1966680,
+            "Absolute Lower Bound": null,
+            "Absolute Upper Bound": null,
+            "%Lower Bound": -0.03,
+            "%Upper Bound": 0.03,
+            "Effective Lower Bound": 1831286.0385841175,
+            "Effective Upper Bound": 1944561.4636511763
+        }
+    ],
+    "CG Price Ladder": [
+        {
+            "MATERIAL_GROUP": "AKYNZEO",
+            "MATERIAL": "AKYNZEO 300MG/0.5MG ORAL CAPSULES",
+            "Reference Customer Group": "PRIVATE HOSPITAL",
+            "CUSTOMER_GROUP": "CHAIN PHARMACY",
+            "Average Price": 1256301.91960625,
+            "Price Ladder": -0.0475364419,
+            "User Price Ladder": -0.05,
+            "Effective Price Ladder": -0.05
+        },
+        {
+            "MATERIAL_GROUP": "AKYNZEO",
+            "MATERIAL": "AKYNZEO 300MG/0.5MG ORAL CAPSULES",
+            "Reference Customer Group": "PRIVATE HOSPITAL",
+            "CUSTOMER_GROUP": "GENERAL CLINIC",
+            "Average Price": 1339117.429905994,
+            "Price Ladder": 0.0152500223,
+            "User Price Ladder": 0,
+            "Effective Price Ladder": 0
+        },
+        {
+            "MATERIAL_GROUP": "AKYNZEO",
+            "MATERIAL": "AKYNZEO 300MG/0.5MG ORAL CAPSULES",
+            "Reference Customer Group": "PRIVATE HOSPITAL",
+            "CUSTOMER_GROUP": "GOVERNMENT HOSPITAL",
+            "Average Price": 1302095.459755583,
+            "Price Ladder": -0.012818133,
+            "User Price Ladder": -0.05,
+            "Effective Price Ladder": -0.05
+        },
+        {
+            "MATERIAL_GROUP": "AKYNZEO",
+            "MATERIAL": "AKYNZEO 300MG/0.5MG ORAL CAPSULES",
+            "Reference Customer Group": "PRIVATE HOSPITAL",
+            "CUSTOMER_GROUP": "PHARMACY STORE",
+            "Average Price": 1317776.284053134,
+            "Price Ladder": -0.0009297378,
+            "User Price Ladder": 0,
+            "Effective Price Ladder": 0
+        },
+        {
+            "MATERIAL_GROUP": "AKYNZEO",
+            "MATERIAL": "AKYNZEO 300MG/0.5MG ORAL CAPSULES",
+            "Reference Customer Group": "PRIVATE HOSPITAL",
+            "CUSTOMER_GROUP": "PRIVATE HOSPITAL",
+            "Average Price": 1319002.610634338,
+            "Price Ladder": 0,
+            "User Price Ladder": 0,
+            "Effective Price Ladder": 0
+        },
+        {
+            "MATERIAL_GROUP": "AKYNZEO",
+            "MATERIAL": "AKYNZEO 300MG/0.5MG ORAL CAPSULES",
+            "Reference Customer Group": "PRIVATE HOSPITAL",
+            "CUSTOMER_GROUP": "WHOLESALER - PHARMACY",
+            "Average Price": 1247650.409001705,
+            "Price Ladder": -0.0540955727,
+            "User Price Ladder": -0.05,
+            "Effective Price Ladder": -0.05
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 12 MG TAB",
+            "Reference Customer Group": "PRIVATE HOSPITAL",
+            "CUSTOMER_GROUP": "CHAIN PHARMACY",
+            "Average Price": 670606.6554938831,
+            "Price Ladder": -0.002123383,
+            "User Price Ladder": 0,
+            "Effective Price Ladder": 0
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 12 MG TAB",
+            "Reference Customer Group": "PRIVATE HOSPITAL",
+            "CUSTOMER_GROUP": "GENERAL CLINIC",
+            "Average Price": 673859.6651913333,
+            "Price Ladder": 0.0027171629,
+            "User Price Ladder": 0.05,
+            "Effective Price Ladder": 0.05
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 12 MG TAB",
+            "Reference Customer Group": "PRIVATE HOSPITAL",
+            "CUSTOMER_GROUP": "GOVERNMENT HOSPITAL",
+            "Average Price": 663453.2367869281,
+            "Price Ladder": -0.0127678184,
+            "User Price Ladder": -0.05,
+            "Effective Price Ladder": -0.05
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 12 MG TAB",
+            "Reference Customer Group": "PRIVATE HOSPITAL",
+            "CUSTOMER_GROUP": "PHARMACY STORE",
+            "Average Price": 672082.7850644107,
+            "Price Ladder": 0.0000731284,
+            "User Price Ladder": 0,
+            "Effective Price Ladder": 0
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 12 MG TAB",
+            "Reference Customer Group": "PRIVATE HOSPITAL",
+            "CUSTOMER_GROUP": "PRIVATE HOSPITAL",
+            "Average Price": 672033.6402877322,
+            "Price Ladder": 0,
+            "User Price Ladder": 0,
+            "Effective Price Ladder": 0
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 12 MG TAB",
+            "Reference Customer Group": "PRIVATE HOSPITAL",
+            "CUSTOMER_GROUP": "WHOLESALER - PHARMACY",
+            "Average Price": 667828.717091134,
+            "Price Ladder": -0.006257013,
+            "User Price Ladder": -0.05,
+            "Effective Price Ladder": -0.05
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 6 MG TAB",
+            "Reference Customer Group": "WHOLESALER - PHARMACY",
+            "CUSTOMER_GROUP": "CHAIN PHARMACY",
+            "Average Price": 499668.1801589577,
+            "Price Ladder": 0.0035450663,
+            "User Price Ladder": 0,
+            "Effective Price Ladder": 0
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 6 MG TAB",
+            "Reference Customer Group": "WHOLESALER - PHARMACY",
+            "CUSTOMER_GROUP": "GENERAL CLINIC",
+            "Average Price": 498056.3664209201,
+            "Price Ladder": 0.0003078626,
+            "User Price Ladder": 0,
+            "Effective Price Ladder": 0
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 6 MG TAB",
+            "Reference Customer Group": "WHOLESALER - PHARMACY",
+            "CUSTOMER_GROUP": "GOVERNMENT HOSPITAL",
+            "Average Price": 479052.1147111111,
+            "Price Ladder": -0.0378607137,
+            "User Price Ladder": -0.05,
+            "Effective Price Ladder": -0.05
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 6 MG TAB",
+            "Reference Customer Group": "WHOLESALER - PHARMACY",
+            "CUSTOMER_GROUP": "PHARMACY STORE",
+            "Average Price": 501215.1066580447,
+            "Price Ladder": 0.0066519491,
+            "User Price Ladder": 0.05,
+            "Effective Price Ladder": 0.05
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 6 MG TAB",
+            "Reference Customer Group": "WHOLESALER - PHARMACY",
+            "CUSTOMER_GROUP": "PRIVATE HOSPITAL",
+            "Average Price": 500743.3639717867,
+            "Price Ladder": 0.0057044902,
+            "User Price Ladder": 0.05,
+            "Effective Price Ladder": 0.05
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 6 MG TAB",
+            "Reference Customer Group": "WHOLESALER - PHARMACY",
+            "CUSTOMER_GROUP": "WHOLESALER - PHARMACY",
+            "Average Price": 497903.0807077857,
+            "Price Ladder": 0,
+            "User Price Ladder": 0,
+            "Effective Price Ladder": 0
+        },
+        {
+            "MATERIAL_GROUP": "MYONAL",
+            "MATERIAL": "MYONAL 50 MG TAB",
+            "Reference Customer Group": "PRIVATE HOSPITAL",
+            "CUSTOMER_GROUP": "CHAIN PHARMACY",
+            "Average Price": 721117.4828161313,
+            "Price Ladder": -0.0001832211,
+            "User Price Ladder": 0,
+            "Effective Price Ladder": 0
+        },
+        {
+            "MATERIAL_GROUP": "MYONAL",
+            "MATERIAL": "MYONAL 50 MG TAB",
+            "Reference Customer Group": "PRIVATE HOSPITAL",
+            "CUSTOMER_GROUP": "GENERAL CLINIC",
+            "Average Price": 722247.8955473604,
+            "Price Ladder": 0.0013840764,
+            "User Price Ladder": 0,
+            "Effective Price Ladder": 0
+        },
+        {
+            "MATERIAL_GROUP": "MYONAL",
+            "MATERIAL": "MYONAL 50 MG TAB",
+            "Reference Customer Group": "PRIVATE HOSPITAL",
+            "CUSTOMER_GROUP": "GOVERNMENT HOSPITAL",
+            "Average Price": 719261.3776014012,
+            "Price Ladder": -0.0027566785,
+            "User Price Ladder": -0.05,
+            "Effective Price Ladder": -0.05
+        },
+        {
+            "MATERIAL_GROUP": "MYONAL",
+            "MATERIAL": "MYONAL 50 MG TAB",
+            "Reference Customer Group": "PRIVATE HOSPITAL",
+            "CUSTOMER_GROUP": "PHARMACY STORE",
+            "Average Price": 722195.1189626546,
+            "Price Ladder": 0.0013109026,
+            "User Price Ladder": 0.05,
+            "Effective Price Ladder": 0.05
+        },
+        {
+            "MATERIAL_GROUP": "MYONAL",
+            "MATERIAL": "MYONAL 50 MG TAB",
+            "Reference Customer Group": "PRIVATE HOSPITAL",
+            "CUSTOMER_GROUP": "PRIVATE HOSPITAL",
+            "Average Price": 721249.6309663305,
+            "Price Ladder": 0,
+            "User Price Ladder": 0,
+            "Effective Price Ladder": 0
+        },
+        {
+            "MATERIAL_GROUP": "MYONAL",
+            "MATERIAL": "MYONAL 50 MG TAB",
+            "Reference Customer Group": "PRIVATE HOSPITAL",
+            "CUSTOMER_GROUP": "WHOLESALER - PHARMACY",
+            "Average Price": 719213.004158723,
+            "Price Ladder": -0.0028237475,
+            "User Price Ladder": -0.05,
+            "Effective Price Ladder": -0.05
+        },
+        {
+            "MATERIAL_GROUP": "URGOCLEAN",
+            "MATERIAL": "URGOCLEAN AG 10X10",
+            "Reference Customer Group": "PHARMACY STORE",
+            "CUSTOMER_GROUP": "GOVERNMENT HOSPITAL",
+            "Average Price": 1185332.344769048,
+            "Price Ladder": -0.0590842363,
+            "User Price Ladder": -0.05,
+            "Effective Price Ladder": -0.05
+        },
+        {
+            "MATERIAL_GROUP": "URGOCLEAN",
+            "MATERIAL": "URGOCLEAN AG 10X10",
+            "Reference Customer Group": "PHARMACY STORE",
+            "CUSTOMER_GROUP": "PHARMACY STORE",
+            "Average Price": 1259764.572445714,
+            "Price Ladder": 0,
+            "User Price Ladder": 0,
+            "Effective Price Ladder": 0
+        },
+        {
+            "MATERIAL_GROUP": "URGOTUL",
+            "MATERIAL": "URGOTUL ABSORB 15X20",
+            "Reference Customer Group": "PHARMACY STORE",
+            "CUSTOMER_GROUP": "GOVERNMENT HOSPITAL",
+            "Average Price": 2032755.108552083,
+            "Price Ladder": 0.0767146223,
+            "User Price Ladder": 0.05,
+            "Effective Price Ladder": 0.05
+        },
+        {
+            "MATERIAL_GROUP": "URGOTUL",
+            "MATERIAL": "URGOTUL ABSORB 15X20",
+            "Reference Customer Group": "PHARMACY STORE",
+            "CUSTOMER_GROUP": "PHARMACY STORE",
+            "Average Price": 1887923.751117647,
+            "Price Ladder": 0,
+            "User Price Ladder": 0,
+            "Effective Price Ladder": 0
+        }
+    ],
+    "MATERIAL Price Ladder": [
+        {
+            "MATERIAL_GROUP": "AKYNZEO",
+            "MATERIAL": "AKYNZEO 300MG/0.5MG ORAL CAPSULES",
+            "Reference Material": "AKYNZEO 300MG/0.5MG ORAL CAPSULES",
+            "Average Price": 1312045.066658866,
+            "Price Ladder": 0,
+            "User Price Ladder": null,
+            "Effective Price Ladder": 0
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 12 MG TAB",
+            "Reference Material": "MERISLON 6 MG TAB",
+            "Average Price": 670473.9020168664,
+            "Price Ladder": 0.3431126204,
+            "User Price Ladder": null,
+            "Effective Price Ladder": 0.343
+        },
+        {
+            "MATERIAL_GROUP": "MERISLON",
+            "MATERIAL": "MERISLON 6 MG TAB",
+            "Reference Material": "MERISLON 6 MG TAB",
+            "Average Price": 499194.1046564939,
+            "Price Ladder": 0,
+            "User Price Ladder": null,
+            "Effective Price Ladder": 0
+        },
+        {
+            "MATERIAL_GROUP": "MYONAL",
+            "MATERIAL": "MYONAL 50 MG TAB",
+            "Reference Material": "MYONAL 50 MG TAB",
+            "Average Price": 720922.1302714503,
+            "Price Ladder": 0,
+            "User Price Ladder": null,
+            "Effective Price Ladder": 0
+        },
+        {
+            "MATERIAL_GROUP": "URGOCLEAN",
+            "MATERIAL": "URGOCLEAN AG 10X10",
+            "Reference Material": "URGOCLEAN AG 10X10",
+            "Average Price": 1238498.221680952,
+            "Price Ladder": 0,
+            "User Price Ladder": null,
+            "Effective Price Ladder": 0
+        },
+        {
+            "MATERIAL_GROUP": "URGOTUL",
+            "MATERIAL": "URGOTUL ABSORB 15X20",
+            "Reference Material": "URGOTUL ABSORB 15X20",
+            "Average Price": 1947853.967987069,
+            "Price Ladder": 0,
+            "User Price Ladder": null,
+            "Effective Price Ladder": 0
+        }
+    ],
+    "COGS Per Unit": [
+        {
+            "MATERIAL": "AKYNZEO 300MG/0.5MG ORAL CAPSULES",
+            "CUSTOMER_GROUP": "CHAIN PHARMACY",
+            "COGS Per Unit": -956455.1562285714,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -956455.1562285714
+        },
+        {
+            "MATERIAL": "AKYNZEO 300MG/0.5MG ORAL CAPSULES",
+            "CUSTOMER_GROUP": "GENERAL CLINIC",
+            "COGS Per Unit": -995476.4585630081,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -995476.4585630081
+        },
+        {
+            "MATERIAL": "AKYNZEO 300MG/0.5MG ORAL CAPSULES",
+            "CUSTOMER_GROUP": "GOVERNMENT HOSPITAL",
+            "COGS Per Unit": -976652.0286460741,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -976652.0286460741
+        },
+        {
+            "MATERIAL": "AKYNZEO 300MG/0.5MG ORAL CAPSULES",
+            "CUSTOMER_GROUP": "PHARMACY STORE",
+            "COGS Per Unit": -973114.2873923188,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -973114.2873923188
+        },
+        {
+            "MATERIAL": "AKYNZEO 300MG/0.5MG ORAL CAPSULES",
+            "CUSTOMER_GROUP": "PRIVATE HOSPITAL",
+            "COGS Per Unit": -970297.0450447144,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -970297.0450447144
+        },
+        {
+            "MATERIAL": "AKYNZEO 300MG/0.5MG ORAL CAPSULES",
+            "CUSTOMER_GROUP": "WHOLESALER - PHARMACY",
+            "COGS Per Unit": -923855.9321638889,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -923855.9321638889
+        },
+        {
+            "MATERIAL": "MERISLON 12 MG TAB",
+            "CUSTOMER_GROUP": "CHAIN PHARMACY",
+            "COGS Per Unit": -86920.4141716567,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -86920.4141716567
+        },
+        {
+            "MATERIAL": "MERISLON 12 MG TAB",
+            "CUSTOMER_GROUP": "GENERAL CLINIC",
+            "COGS Per Unit": -91549.8078529658,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -91549.8078529658
+        },
+        {
+            "MATERIAL": "MERISLON 12 MG TAB",
+            "CUSTOMER_GROUP": "GOVERNMENT HOSPITAL",
+            "COGS Per Unit": -86070.2547770701,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -86070.2547770701
+        },
+        {
+            "MATERIAL": "MERISLON 12 MG TAB",
+            "CUSTOMER_GROUP": "PHARMACY STORE",
+            "COGS Per Unit": -87433.5413899956,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -87433.5413899956
+        },
+        {
+            "MATERIAL": "MERISLON 12 MG TAB",
+            "CUSTOMER_GROUP": "PRIVATE HOSPITAL",
+            "COGS Per Unit": -87667.0868824531,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -87667.0868824531
+        },
+        {
+            "MATERIAL": "MERISLON 12 MG TAB",
+            "CUSTOMER_GROUP": "WHOLESALER - PHARMACY",
+            "COGS Per Unit": -85094.4970175721,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -85094.4970175721
+        },
+        {
+            "MATERIAL": "MERISLON 6 MG TAB",
+            "CUSTOMER_GROUP": "CHAIN PHARMACY",
+            "COGS Per Unit": -67318.7858238201,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -67318.7858238201
+        },
+        {
+            "MATERIAL": "MERISLON 6 MG TAB",
+            "CUSTOMER_GROUP": "GENERAL CLINIC",
+            "COGS Per Unit": -68916.7411566536,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -68916.7411566536
+        },
+        {
+            "MATERIAL": "MERISLON 6 MG TAB",
+            "CUSTOMER_GROUP": "GOVERNMENT HOSPITAL",
+            "COGS Per Unit": -61774.2666666667,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -61774.2666666667
+        },
+        {
+            "MATERIAL": "MERISLON 6 MG TAB",
+            "CUSTOMER_GROUP": "PHARMACY STORE",
+            "COGS Per Unit": -67414.2961438178,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -67414.2961438178
+        },
+        {
+            "MATERIAL": "MERISLON 6 MG TAB",
+            "CUSTOMER_GROUP": "PRIVATE HOSPITAL",
+            "COGS Per Unit": -68065.8140330861,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -68065.8140330861
+        },
+        {
+            "MATERIAL": "MERISLON 6 MG TAB",
+            "CUSTOMER_GROUP": "WHOLESALER - PHARMACY",
+            "COGS Per Unit": -65062.1384344652,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -65062.1384344652
+        },
+        {
+            "MATERIAL": "MYONAL 50 MG TAB",
+            "CUSTOMER_GROUP": "CHAIN PHARMACY",
+            "COGS Per Unit": -82513.1845701272,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -82513.1845701272
+        },
+        {
+            "MATERIAL": "MYONAL 50 MG TAB",
+            "CUSTOMER_GROUP": "GENERAL CLINIC",
+            "COGS Per Unit": -85076.547829582,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -85076.547829582
+        },
+        {
+            "MATERIAL": "MYONAL 50 MG TAB",
+            "CUSTOMER_GROUP": "GOVERNMENT HOSPITAL",
+            "COGS Per Unit": -82376.7744165946,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -82376.7744165946
+        },
+        {
+            "MATERIAL": "MYONAL 50 MG TAB",
+            "CUSTOMER_GROUP": "PHARMACY STORE",
+            "COGS Per Unit": -81383.0617894737,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -81383.0617894737
+        },
+        {
+            "MATERIAL": "MYONAL 50 MG TAB",
+            "CUSTOMER_GROUP": "PRIVATE HOSPITAL",
+            "COGS Per Unit": -84154.4389280785,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -84154.4389280785
+        },
+        {
+            "MATERIAL": "MYONAL 50 MG TAB",
+            "CUSTOMER_GROUP": "WHOLESALER - PHARMACY",
+            "COGS Per Unit": -81161.9146805206,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -81161.9146805206
+        },
+        {
+            "MATERIAL": "URGOCLEAN AG 10X10",
+            "CUSTOMER_GROUP": "GOVERNMENT HOSPITAL",
+            "COGS Per Unit": -570359.0413774999,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -570359.0413774999
+        },
+        {
+            "MATERIAL": "URGOCLEAN AG 10X10",
+            "CUSTOMER_GROUP": "PHARMACY STORE",
+            "COGS Per Unit": -641885.400774074,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -641885.400774074
+        },
+        {
+            "MATERIAL": "URGOTUL ABSORB 15X20",
+            "CUSTOMER_GROUP": "GOVERNMENT HOSPITAL",
+            "COGS Per Unit": -985208.7909563637,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -985208.7909563637
+        },
+        {
+            "MATERIAL": "URGOTUL ABSORB 15X20",
+            "CUSTOMER_GROUP": "PHARMACY STORE",
+            "COGS Per Unit": -977300.8771709678,
+            "User COGS Per Unit": null,
+            "Effective COGS Per Unit": -977300.8771709678
+        }
+    ]
+}
