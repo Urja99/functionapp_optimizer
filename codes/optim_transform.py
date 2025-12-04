@@ -17,7 +17,8 @@ from codes.constants import (
     foc_sales_qty,
     cogs,
     list_price,
-    overall_discount
+    overall_discount,
+    ex_rate
 )
 
 
@@ -148,6 +149,7 @@ def get_optim_transform(
             ("COGS_per_unit", 1),
             (overall_discount, 2),
             (foc_sales_qty, 3),
+            (ex_rate,4)
         ]
     )
 

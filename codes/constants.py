@@ -28,6 +28,7 @@ competitor_columns=["Competitor_1_PRICE",
 external_factors=["Temperature","INFLATION","GDP"]
 seasonality_index=["SI_MATERIAL_MONTH","SI_MATERIAL_CG_MONTH"]
 cogs="COGS"
+ex_rate = "Exchange_Rate_CHF"
 overall_discount="OVERALL_DISCOUNT"
 misc_flags=["misc_rise","misc_dip"]
 list_price="LIST_PRICE"
@@ -75,36 +76,45 @@ variable="Variable"
 maximum="Max"
 minimum="Min"
 
-
-# Columns where min-max transformation is applied
 min_max_columns = [
-    *competitor_columns,
-    discount_columns[0],
-    foc_sales_qty,
-    *external_factors,
-    misc_flags[0],
-    *time_period_columns[1:3],
-    *seasonality_index,
-    holiday_columns[0],
-    overall_discount
+    "FOC_SALES_QTY",
+    "SEASONALITY_MxCG",
+    "Competitor_1_PRICE",
+    "Competitor_2_PRICE",
+    "Competitor_3_PRICE",
+    "Competitor_4_PRICE",
+    "Competitor_5_PRICE",
+    "Competitor_6_PRICE",
+    "Competitor_7_PRICE",
+    "Competitor_8_PRICE",
+    "Competitor_9_PRICE",
+    "Competitor_10_PRICE",
+    "Competitor_11_PRICE",
+]
+# Columns where min-max transformation is applied
+log_columns = min_max_columns + [
+    "PRICE",
+    "SIG_HOLIDAY_FLAG",
+    "SIG_PANTRY_FLAG",
+    "MISC_FLAG",
 ]
 
 
-no_transform=[cogs]
+no_transform=[cogs,ex_rate]
 
 # Columns where log transformation is applied
-log_columns = min_max_columns + [price] + [holiday_columns[1]] + discount_columns[1:3]
+# log_columns = min_max_columns + [price] + [holiday_columns[1]] + discount_columns[1:3]
 
 
 # Columns with negative effect
-negative_columns = [price, external_factors[1]]
+negative_columns = ["PRICE", "PANTRY_LOADING"]
 
 data_path = (
-    "./static_input/Modelling_Data.xlsx"
+    "./static_input/Market/Thailand/ADS_STL_MxCG_20241220_Sig_Holiday_pantry_Flags_v3.xlsx"
 )
-min_max_data = "./static_input/min_max.xlsx"
-coeff_data = "./static_input/coeffs.xlsx"
-template_path = "./static_input/Optimizer Output Template.xlsx"
+min_max_data = "./static_input/Market/Thailand/min_max_data.xlsx"
+coeff_data = "./static_input/Market/Thailand/Coeffs.xlsx"
+template_path = "./static_input/Market/Thailand/Optimizer Output Template.xlsx"
 # package = "openpyxl"
 package = "xlwings"
 # Here

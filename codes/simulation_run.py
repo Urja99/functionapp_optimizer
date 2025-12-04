@@ -18,6 +18,8 @@ def generate_simulation_function(
 
         net_gm = []
         net_rev = []
+        net_gm_ex = []
+        net_rev_ex = []
 
         for i in range(len(price)):
 
@@ -39,6 +41,15 @@ def generate_simulation_function(
                 ]
             ) * (price_full.reshape(-1))
 
+            rev_ex = (
+                preds
+                - additonal_data[i][
+                    :, additonal_data_required[foc_sales_qty]
+                ]
+            ) * (price_full.reshape(-1)) * additonal_data[i][
+                    :, additonal_data_required["Exchange_Rate_CHF"]
+                ]
+
             gm = rev + (
                 preds
                 * additonal_data[i][
@@ -46,10 +57,21 @@ def generate_simulation_function(
                 ]
             )
 
+            gm_ex = rev_ex + (
+                preds
+                * additonal_data[i][
+                    :, additonal_data_required["COGS_per_unit"]
+                ] * additonal_data[i][
+                    :, additonal_data_required["Exchange_Rate_CHF"]
+                ]
+            )
+
             net_rev.append(rev.sum())
+            net_rev_ex.append(rev_ex.sum())
 
             net_gm.append(gm.sum())
+            net_gm_ex.append(gm_ex.sum())
 
-        return net_rev, net_gm
+        return net_rev, net_gm,net_rev_ex,net_gm_ex
 
     return simulation_function
