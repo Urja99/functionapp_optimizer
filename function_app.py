@@ -5,7 +5,6 @@ import numpy as np
 import pandas as pd
 # You must ensure that your 'codes' module is available in the deployment package
 # so this import works correctly in the Azure environment.
-from codes.optim_run import run_optimization
 
 # This defines the Function App and sets the default authentication level.
 app = func.FunctionApp(http_auth_level=func.AuthLevel.FUNCTION)
@@ -21,7 +20,11 @@ def run_optimizer(req: func.HttpRequest) -> func.HttpResponse:
     # 1. Get JSON data from the incoming request from FastAPI
     try:
         json_data = req.get_json()
-        country_code = req.params.get('country_code')
+        country_code = req.params.get('country_code') 
+        if country_code=="TH":
+            from codes_th.optim_run import run_optimization
+        elif country_code=="IDN":
+            from codes_idn.optim_run import run_optimization
     except ValueError:
         return func.HttpResponse(
              "Error: Invalid JSON format in the request body.",

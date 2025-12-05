@@ -48,7 +48,7 @@ from scipy.optimize import (
 # )
 # from codes.simulation_run import generate_simulation_function
 
-import shutil
+# import shutil
 
 
 def run_optimization(input_data_json: str, country_code: str) -> None:
@@ -60,11 +60,13 @@ def run_optimization(input_data_json: str, country_code: str) -> None:
         country_code : str
         Country code (IDN or TH) to select config
     """
-
-    if country_code=="IDN":
-        shutil.copyfile("codes/constants_indonesia.py", "codes/constants.py")
-    elif country_code=="TH":
-        shutil.copyfile("codes/constants_thailand.py", "codes/constants.py")
+    # print('import shutil start')
+    # import shutil
+    # # print('import shutil success')
+    # if country_code=="IDN":
+    #     shutil.copyfile("codes/constants_indonesia.py", "codes/constants.py")
+    # elif country_code=="TH":
+    #     shutil.copyfile("codes/constants_thailand.py", "codes/constants.py")
     # elif country_code=="HK":
     #     shutil.copyfile("codes/constants_hk.py", "codes/constants.py")
     
