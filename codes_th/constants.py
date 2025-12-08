@@ -110,7 +110,7 @@ no_transform=[cogs,ex_rate]
 negative_columns = ["PRICE", "PANTRY_LOADING"]
 
 data_path = (
-    "./static_input/Market/Thailand/ADS_STL_MxCG_20241220_Sig_Holiday_pantry_Flags_v3.xlsx"
+    "./static_input/Market/Thailand/Modelling_Data (1).xlsx"
 )
 min_max_data = "./static_input/Market/Thailand/min_max_data.xlsx"
 coeff_data = "./static_input/Market/Thailand/coeffs.xlsx"
