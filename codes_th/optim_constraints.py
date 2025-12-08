@@ -93,8 +93,8 @@ def generate_constraints_and_bounds(
     # Step 1
     result_df = filtered_bounds_df.merge(
         reference_result,
-        left_on=customer_group,
-        right_on=customer_group,
+        left_on=[material,customer_group],
+        right_on=[material,customer_group],
         how="left",
     )
     # Step 2
